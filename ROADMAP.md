@@ -6,7 +6,8 @@ Fetchable, checksum-verified cross-platform test environments (Linux, Windows, A
 
 | Area | Current State | Notes |
 | --- | --- | --- |
-| Version | `0.4.0` (preparing) | Previous published release: `v0.3.0` |
+| Version | ![Latest Release](https://img.shields.io/github/v/release/HELIX-Origin-Dev/XPlat-Lab?style=plastic&labelColor=090b12) | Live from GitHub Releases · ![Pre-release](https://img.shields.io/github/v/release/HELIX-Origin-Dev/XPlat-Lab?include_prereleases&label=pre-release&style=plastic&labelColor=090b12) |
+| CI & Health | ![CI](https://img.shields.io/github/actions/workflow/status/HELIX-Origin-Dev/XPlat-Lab/ci.yml?branch=main&label=CI&style=plastic&labelColor=090b12) | ![Open Issues](https://img.shields.io/github/issues/HELIX-Origin-Dev/XPlat-Lab?style=plastic&labelColor=090b12) |
 | Backends | 4 Live | QEMU (default), Docker, Podman, Android AVD |
 | Native Launchers | 3 Live | `bin/xplat` (POSIX), `bin/xplat.ps1` (PS 5.1/7+), `bin/xplat.cmd` (CMD) |
 | TUI Engine | Shared ESM | `@helix-origin-dev/helix-tui` (vendored until npm publish) |
