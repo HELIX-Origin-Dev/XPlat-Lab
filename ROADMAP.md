@@ -4,6 +4,8 @@ Fetchable, checksum-verified cross-platform test environments (Linux, Windows, A
 
 ## 📊 Status At A Glance
 
+[![Latest Release Card](https://health.helix-origin.club/release-card/XPlat-Lab.svg)](https://github.com/HELIX-Origin-Dev/XPlat-Lab/releases/latest)
+
 | Area | Current State | Notes |
 | --- | --- | --- |
 | Version | ![Latest Release](https://img.shields.io/github/v/release/HELIX-Origin-Dev/XPlat-Lab?style=plastic&labelColor=090b12) | Live from GitHub Releases · ![Pre-release](https://img.shields.io/github/v/release/HELIX-Origin-Dev/XPlat-Lab?include_prereleases&label=pre-release&style=plastic&labelColor=090b12) |
