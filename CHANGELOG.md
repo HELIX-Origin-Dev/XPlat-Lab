@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Changed
+
+- **Metadata:** retired `.github/hub.json` deleted (no live system reads it).
+
 ### Added
 
 - **In-repo documentation (`docs/`):** mandated modular layout with purpose-named user pages (getting started, CLI reference, TUI, instances/backends, GitHub sandbox workflows) and developer pages (architecture, testing, localization, releases); README documentation links now point at `docs/` (the removed portal site is no longer referenced).
