@@ -25,10 +25,9 @@ xplat-lab gives you named, repeatable Ubuntu, Debian, Fedora, Windows, and Andro
 - **A three-pane TUI** — `node scripts/tui.mjs` (or `./bin/xplat tui`) opens a live control surface: actions left, DETAILS & STATUS right, streaming CONSOLE below.
 - **Speaks your language** — the interface follows your system locale (English, German, French, Spanish, Brazilian Portuguese, Japanese, Simplified Chinese, Russian), with per-message fallback to English.
 
-![XPlat Lab TUI — three-pane layout](portal/assets/img/tui-preview.png)
 ## Quick start
 
-Requirements: Node.js 20+, one backend (QEMU, Docker, Podman, or Android SDK), OpenSSH and curl; on Linux/macOS/Windows the native launchers automatically locate host tools and hardware acceleration (KVM/HVF/WHPX, with `tcg` fallback) — see [the docs](https://xplat-lab.helix-origin.club/) for details.
+Requirements: Node.js 20+, one backend (QEMU, Docker, Podman, or Android SDK), OpenSSH and curl; on Linux/macOS/Windows the native launchers automatically locate host tools and hardware acceleration (KVM/HVF/WHPX, with `tcg` fallback) — see [the docs](docs/getting-started.md) for details.
 
 ```
 ./bin/xplat doctor                   # check host OS, hypervisor & tools
@@ -52,7 +51,7 @@ Or open the TUI and do the same with arrow keys:
 
 ## Documentation
 
-Full documentation lives at [**xplat-lab.helix-origin.club**](https://xplat-lab.helix-origin.club/) — getting started, the CLI reference, the TUI, images and instances, backends, localization, and the developer guides. The site is built from the `portal/` folder in this repository.
+See the [`docs/`](docs/README.md) folder — getting started, the command surface, and the copyable GitHub sandbox workflows (`examples/github-workflows/`).
 
 ## What it is for
 

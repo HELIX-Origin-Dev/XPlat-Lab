@@ -6,6 +6,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Added
+
+- **In-repo documentation (`docs/`):** mandated modular layout with purpose-named user pages (getting started, CLI reference, TUI, instances/backends, GitHub sandbox workflows) and developer pages (architecture, testing, localization, releases); README documentation links now point at `docs/` (the removed portal site is no longer referenced).
+- **Copyable GitHub sandbox workflows (`examples/github-workflows/`):** Linux (Xvfb snapshots + interactive tmate session) and Android (headless AVD) manual-dispatch workflows shipped as `.example` files users copy into their own `.github/workflows/` — the GitHub-hosted alternatives to local XPlat Lab VMs.
+
 ## [0.4.0] - 2026-12-25
 
 Cross-platform native layer, per-OS launchers (`bin/xplat*`), `doctor` diagnostics, host-guest `cp`/`copy`, and `@helix-origin-dev/helix-tui` TUI adoption.

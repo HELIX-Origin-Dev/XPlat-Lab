@@ -47,7 +47,7 @@ flowchart LR
   - Portable root resolution (`env` → `xplat.local.json` → `~/.xplat` defaults) with per-machine instance sizing overrides.
 - **Testing, Docs & CI:**
   - Dependency-free `node:test` suite green across Windows, Ubuntu, and macOS in CI (`.github/workflows/ci.yml`).
-  - Portal docs site (`xplat-lab.helix-origin.club`) covering user guides, developer architecture, and troubleshooting.
+  - In-repo documentation (`docs/user/`, `docs/developer/`) covering getting started, CLI/TUI reference, instances/backends, architecture, testing, and localization — plus copyable GitHub sandbox workflow examples (`examples/github-workflows/`).
   - Release prepared at `v0.4.0` (no-asset tag releases; no binary assets shipped).
 
 ## 🚀 Planned Features & Next Milestones
