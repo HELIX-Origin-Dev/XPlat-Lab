@@ -1,3 +1,5 @@
+# xplat-lab
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/branding/banners/readme-banner-1280x320-dark.png">
@@ -5,8 +7,6 @@
     <img src=".github/branding/banners/readme-banner-1280x320-dark.png" alt="xplat-lab banner" width="100%">
   </picture>
 </p>
-
-# xplat-lab
 
 <p>
   <a href="https://github.com/HELIX-Origin-Dev/XPlat-Lab/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/HELIX-Origin-Dev/XPlat-Lab/ci.yml?branch=main&amp;label=CI&amp;style=plastic&amp;labelColor=090b12" alt="CI" height="22" /></a>
