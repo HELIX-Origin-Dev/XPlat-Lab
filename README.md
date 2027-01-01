@@ -10,7 +10,10 @@
 
 <p>
   <a href="https://github.com/HELIX-Origin-Dev/XPlat-Lab/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/HELIX-Origin-Dev/XPlat-Lab/ci.yml?branch=main&amp;label=CI&amp;style=plastic&amp;labelColor=090b12" alt="CI" height="22" /></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-38bdf8?style=plastic&amp;labelColor=090b12" alt="License: MIT" height="22" /></a>
+  <a href="https://github.com/HELIX-Origin-Dev/XPlat-Lab/actions/workflows/codeql.yml"><img src="https://img.shields.io/github/actions/workflow/status/HELIX-Origin-Dev/XPlat-Lab/codeql.yml?branch=main&amp;label=CodeQL&amp;style=plastic&amp;labelColor=090b12" alt="CodeQL" height="22" /></a>
+  <a href="https://github.com/HELIX-Origin-Dev/XPlat-Lab/releases"><img src="https://img.shields.io/github/v/release/HELIX-Origin-Dev/XPlat-Lab?include_prereleases&amp;sort=semver&amp;display_name=tag&amp;label=Release&amp;style=plastic&amp;labelColor=090b12&amp;color=f43f5e" alt="Release" height="22" /></a>
+  <a href="https://github.com/HELIX-Origin-Dev/XPlat-Lab/issues"><img src="https://img.shields.io/github/issues/HELIX-Origin-Dev/XPlat-Lab?label=Issues&amp;style=plastic&amp;labelColor=090b12&amp;color=818cf8" alt="Issues" height="22" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/HELIX-Origin-Dev/XPlat-Lab?label=License&amp;style=plastic&amp;labelColor=090b12&amp;color=38bdf8" alt="License" height="22" /></a>
 </p>
 
 **Fetchable, checksum-verified cross-platform test environments that run from any command line** — QEMU virtual machines (Linux and Windows) by default, containers (Docker or Podman) and headless Android emulators (AVD) on request.
